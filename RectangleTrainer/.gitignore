@@ -1,0 +1,34 @@
+## Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+out/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.assets.json
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Test results
+TestResults/
+coverage/
+*.trx
+*.coveragexml
+
+## Rider
+.idea/
+
+## User settings (not shared)
+RectangleTrainer.Wpf/appsettings.Development.json
