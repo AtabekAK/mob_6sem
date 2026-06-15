@@ -1,14 +1,62 @@
-﻿[
-  { "question": "apple", "answer": "яблоко", "hint": "фрукт" },
-  { "question": "cat", "answer": "кошка", "hint": "животное" },
-  { "question": "dog", "answer": "собака", "hint": "животное" },
-  { "question": "book", "answer": "книга", "hint": "читают" },
-  { "question": "house", "answer": "дом", "hint": "жилище" },
-  { "question": "water", "answer": "вода", "hint": "напиток" },
-  { "question": "sun", "answer": "солнце", "hint": "на небе" },
-  { "question": "moon", "answer": "луна", "hint": "ночью на небе" },
-  { "question": "tree", "answer": "дерево", "hint": "растёт в лесу" },
-  { "question": "friend", "answer": "друг", "hint": "близкий человек" },
-  { "question": "school", "answer": "школа", "hint": "учатся дети" },
-  { "question": "computer", "answer": "компьютер", "hint": "электронное устройство" }
+[
+  {
+    "Question": "apple",
+    "Answer": "\u044F\u0431\u043B\u043E\u043A\u043E",
+    "Hint": "\u0444\u0440\u0443\u043A\u0442"
+  },
+  {
+    "Question": "cat",
+    "Answer": "\u043A\u043E\u0448\u043A\u0430",
+    "Hint": "\u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435"
+  },
+  {
+    "Question": "dog",
+    "Answer": "\u0441\u043E\u0431\u0430\u043A\u0430",
+    "Hint": "\u0436\u0438\u0432\u043E\u0442\u043D\u043E\u0435"
+  },
+  {
+    "Question": "book",
+    "Answer": "\u043A\u043D\u0438\u0433\u0430",
+    "Hint": "\u0447\u0438\u0442\u0430\u044E\u0442"
+  },
+  {
+    "Question": "house",
+    "Answer": "\u0434\u043E\u043C",
+    "Hint": "\u0436\u0438\u043B\u0438\u0449\u0435"
+  },
+  {
+    "Question": "water",
+    "Answer": "\u0432\u043E\u0434\u0430",
+    "Hint": "\u043D\u0430\u043F\u0438\u0442\u043E\u043A"
+  },
+  {
+    "Question": "sun",
+    "Answer": "\u0441\u043E\u043B\u043D\u0446\u0435",
+    "Hint": "\u043D\u0430 \u043D\u0435\u0431\u0435"
+  },
+  {
+    "Question": "moon",
+    "Answer": "\u043B\u0443\u043D\u0430",
+    "Hint": "\u043D\u043E\u0447\u044C\u044E \u043D\u0430 \u043D\u0435\u0431\u0435"
+  },
+  {
+    "Question": "tree",
+    "Answer": "\u0434\u0435\u0440\u0435\u0432\u043E",
+    "Hint": "\u0440\u0430\u0441\u0442\u0451\u0442 \u0432 \u043B\u0435\u0441\u0443"
+  },
+  {
+    "Question": "friend",
+    "Answer": "\u0434\u0440\u0443\u0433",
+    "Hint": "\u0431\u043B\u0438\u0437\u043A\u0438\u0439 \u0447\u0435\u043B\u043E\u0432\u0435\u043A"
+  },
+  {
+    "Question": "school",
+    "Answer": "\u0448\u043A\u043E\u043B\u0430",
+    "Hint": "\u0443\u0447\u0430\u0442\u0441\u044F \u0434\u0435\u0442\u0438"
+  },
+  {
+    "Question": "computer",
+    "Answer": "\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440",
+    "Hint": "\u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\u0435 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u043E"
+  }
 ]
