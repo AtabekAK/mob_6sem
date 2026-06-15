@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlashCards.Console")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81a772f89927184e82676e0e4c299d52dfbd2104")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d1d5b5a3553bd62e22e4f69c50fb364e7b9e465")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlashCards.Console")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlashCards.Console")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

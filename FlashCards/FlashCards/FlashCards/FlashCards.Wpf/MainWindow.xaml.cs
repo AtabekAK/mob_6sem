@@ -475,8 +475,23 @@ CLI parameters:
         MessageBox.Show(text, ru ? "Справка" : "Help", MessageBoxButton.OK, MessageBoxImage.Information);
     }
 
+    private void EditorButton_Click(object sender, RoutedEventArgs e)
+    {
+        var editor = new CardEditorWindow(_repo) { Owner = this };
+        editor.ShowDialog();
+        LoadCategories();
+    }
+
+    private void StatsButton_Click(object sender, RoutedEventArgs e)
+    {
+        var stats = new StatisticsWindow(_repo) { Owner = this };
+        stats.ShowDialog();
+    }
+
     private void Window_Closing(object? sender, System.ComponentModel.CancelEventArgs e)
     {
         _settings.Save();
     }
 }
+
+

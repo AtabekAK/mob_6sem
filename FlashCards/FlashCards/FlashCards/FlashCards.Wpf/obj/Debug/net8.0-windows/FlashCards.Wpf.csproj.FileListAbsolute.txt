@@ -25,3 +25,7 @@ C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\De
 C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\FlashCards.Wpf.pdb
 C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\FlashCards.Wpf.genruntimeconfig.cache
 C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\ref\FlashCards.Wpf.dll
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\CardEditorWindow.baml
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\CardEditorWindow.g.cs
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\StatisticsWindow.baml
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Wpf\obj\Debug\net8.0-windows\StatisticsWindow.g.cs

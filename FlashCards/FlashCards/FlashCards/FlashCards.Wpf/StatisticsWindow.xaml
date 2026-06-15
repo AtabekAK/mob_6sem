@@ -1,0 +1,54 @@
+﻿<Window x:Class="FlashCards.Wpf.StatisticsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Статистика" Height="500" Width="700"
+        WindowStartupLocation="CenterOwner"
+        KeyDown="Window_KeyDown">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Статистика по карточкам"
+                   FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <!-- Выбор категории -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Категория:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+            <ComboBox x:Name="CategoryCombo" Width="180"
+                      SelectionChanged="CategoryCombo_SelectionChanged"/>
+            <Button Content="Сбросить статистику" Padding="8,5" Margin="20,0,0,0"
+                    Click="ResetButton_Click" Foreground="Red"/>
+        </StackPanel>
+
+        <!-- Таблица -->
+        <DataGrid Grid.Row="2" x:Name="StatsGrid"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  AlternatingRowBackground="#F5F5F5"
+                  HeadersVisibility="Column"
+                  GridLinesVisibility="Horizontal"
+                  CanUserResizeRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Вопрос" Binding="{Binding Question}" Width="*"/>
+                <DataGridTextColumn Header="Ответ" Binding="{Binding Answer}" Width="*"/>
+                <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="100"/>
+                <DataGridTextColumn Header="Показано" Binding="{Binding TimesShown}" Width="80"/>
+                <DataGridTextColumn Header="Знал" Binding="{Binding TimesKnown}" Width="60"/>
+                <DataGridTextColumn Header="%" Binding="{Binding SuccessRate}" Width="60"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Итого -->
+        <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="0,10,0,0">
+            <TextBlock x:Name="SummaryText" FontWeight="SemiBold" VerticalAlignment="Center"/>
+            <Button Content="Закрыть" Width="100" Padding="8"
+                    Margin="20,0,0,0" Click="CloseButton_Click"
+                    HorizontalAlignment="Right"/>
+        </StackPanel>
+    </Grid>
+</Window>
