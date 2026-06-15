@@ -1,0 +1,14 @@
+﻿[
+  { "question": "apple", "answer": "яблоко", "hint": "фрукт" },
+  { "question": "cat", "answer": "кошка", "hint": "животное" },
+  { "question": "dog", "answer": "собака", "hint": "животное" },
+  { "question": "book", "answer": "книга", "hint": "читают" },
+  { "question": "house", "answer": "дом", "hint": "жилище" },
+  { "question": "water", "answer": "вода", "hint": "напиток" },
+  { "question": "sun", "answer": "солнце", "hint": "на небе" },
+  { "question": "moon", "answer": "луна", "hint": "ночью на небе" },
+  { "question": "tree", "answer": "дерево", "hint": "растёт в лесу" },
+  { "question": "friend", "answer": "друг", "hint": "близкий человек" },
+  { "question": "school", "answer": "школа", "hint": "учатся дети" },
+  { "question": "computer", "answer": "компьютер", "hint": "электронное устройство" }
+]

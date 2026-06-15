@@ -1,0 +1,15 @@
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\bin\Debug\net8.0\Data\capitals.json
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\bin\Debug\net8.0\Data\english.json
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\bin\Debug\net8.0\Data\math.json
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\bin\Debug\net8.0\FlashCards.Core.deps.json
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\bin\Debug\net8.0\FlashCards.Core.dll
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\bin\Debug\net8.0\FlashCards.Core.pdb
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.AssemblyInfoInputs.cache
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.AssemblyInfo.cs
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.csproj.CoreCompileInputs.cache
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.sourcelink.json
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.dll
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\refint\FlashCards.Core.dll
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\FlashCards.Core.pdb
+C:\Users\atash\MyProjects\FlashCards\FlashCards\FlashCards\FlashCards.Core\obj\Debug\net8.0\ref\FlashCards.Core.dll

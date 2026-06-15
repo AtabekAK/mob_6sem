@@ -1,0 +1,14 @@
+﻿[
+  { "question": "Россия", "answer": "Москва", "hint": "" },
+  { "question": "Франция", "answer": "Париж", "hint": "" },
+  { "question": "Германия", "answer": "Берлин", "hint": "" },
+  { "question": "Италия", "answer": "Рим", "hint": "" },
+  { "question": "Испания", "answer": "Мадрид", "hint": "" },
+  { "question": "Великобритания", "answer": "Лондон", "hint": "" },
+  { "question": "Япония", "answer": "Токио", "hint": "" },
+  { "question": "Китай", "answer": "Пекин", "hint": "" },
+  { "question": "США", "answer": "Вашингтон", "hint": "" },
+  { "question": "Канада", "answer": "Оттава", "hint": "" },
+  { "question": "Беларусь", "answer": "Минск", "hint": "" },
+  { "question": "Украина", "answer": "Киев", "hint": "" }
+]
