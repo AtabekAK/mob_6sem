@@ -1,31 +1,23 @@
-using RectangleTrainer.Core.Enums;
+п»їusing RectangleTrainer.Core.Enums;
 using RectangleTrainer.Core.Services;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-// ============================================================
-//  RectangleTrainer.Console — демонстрация переиспользования
-//  библиотеки RectangleTrainer.Core в Console-приложении
-// ============================================================
-
 static void PrintHelp()
 {
     Console.WriteLine();
-    Console.WriteLine("RectangleTrainer Console");
-    Console.WriteLine("========================");
-    Console.WriteLine("Использование:");
-    Console.WriteLine("  dotnet run                          Интерактивный режим");
-    Console.WriteLine("  dotnet run -- --mode Learning       Режим обучения");
-    Console.WriteLine("  dotnet run -- --mode Quiz           Режим проверки знаний");
-    Console.WriteLine("  dotnet run -- --measure BySides     Задания «вычисли» (по умолчанию)");
-    Console.WriteLine("  dotnet run -- --measure ByPoints    Задания «построй» (текстовый ввод)");
-    Console.WriteLine("  dotnet run -- --count N             Количество заданий (по умолчанию 5)");
-    Console.WriteLine("  dotnet run -- --help                Эта справка");
+    Console.WriteLine("RectangleTrainer Console вЂ” РўСЂРµРЅР°Р¶С‘СЂ РїРѕ РіРµРѕРјРµС‚СЂРёРё");
+    Console.WriteLine("==================================================");
+    Console.WriteLine("РСЃРїРѕР»СЊР·РѕРІР°РЅРёРµ:");
+    Console.WriteLine("  dotnet run                          РїРѕР»СЊР·РѕРІР°С‚РµР»СЊСЃРєРёР№ СЂРµР¶РёРј");
+    Console.WriteLine("  dotnet run -- --mode Learning       СЂРµР¶РёРј РѕР±СѓС‡РµРЅРёСЏ (СЃ РїРѕРґСЃРєР°Р·РєР°РјРё)");
+    Console.WriteLine("  dotnet run -- --mode Quiz           СЂРµР¶РёРј РїСЂРѕРІРµСЂРєРё Р·РЅР°РЅРёР№ (СЃ Р¶РёР·РЅСЏРјРё)");
+    Console.WriteLine("  dotnet run -- --measure BySides     СЂРµР¶РёРј РїРѕ СЃС‚РѕСЂРѕРЅР°Рј (РїРѕ СѓРјРѕР»С‡Р°РЅРёСЋ)");
+    Console.WriteLine("  dotnet run -- --measure ByPoints    СЂРµР¶РёРј РїРѕ С‚РѕС‡РєР°Рј (РїРѕСЃС‚СЂРѕРµРЅРёРµ)");
+    Console.WriteLine("  dotnet run -- --count N             РєРѕР»РёС‡РµСЃС‚РІРѕ Р·Р°РґР°РЅРёР№ (РїРѕ СѓРјРѕР»С‡Р°РЅРёСЋ 5)");
+    Console.WriteLine("  dotnet run -- --help                СЃРїСЂР°РІРєР°");
     Console.WriteLine();
 }
-
-// ---------- разбор аргументов командной строки ----------
-// args — неявный параметр top-level statements, используем его напрямую
 
 if (args.Contains("--help") || args.Contains("-h") || args.Contains("/?"))
 {
@@ -53,36 +45,32 @@ for (int i = 0; i < args.Length; i++)
     }
 }
 
-// ---------- игровой цикл ----------
-Console.WriteLine("г======================================¬");
-Console.WriteLine("¦      RectangleTrainer  Console       ¦");
-Console.WriteLine("L======================================-");
-Console.WriteLine($"Режим: {(mode == GameMode.Quiz ? "Проверка знаний" : "Обучение")} | " +
-                  $"Ввод: {(measure == MeasureMode.BySides ? "По сторонам" : "По точкам (текст)")} | " +
-                  $"Заданий: {count}");
-Console.WriteLine("(Введите --help для справки)");
-Console.WriteLine();
+Console.WriteLine("======================================");
+Console.WriteLine("      RectangleTrainer  Console       ");
+Console.WriteLine("======================================");
+Console.WriteLine($"Р РµР¶РёРј: {(mode == GameMode.Quiz ? "РџСЂРѕРІРµСЂРєР° Р·РЅР°РЅРёР№" : "РћР±СѓС‡РµРЅРёРµ")} | " +
+                  $"РўРёРї: {(measure == MeasureMode.BySides ? "РџРѕ СЃС‚РѕСЂРѕРЅР°Рј" : "РџРѕ С‚РѕС‡РєР°Рј (СЃР±РѕСЂРєР°)")} | " +
+                  $"Р—Р°РґР°РЅРёР№: {count}");
+Console.WriteLine("(Р’РІРµРґРёС‚Рµ --help РґР»СЏ СЃРїСЂР°РІРєРё)\n");
 
 bool infinityLives = mode == GameMode.Learning;
-
 var engine = new GameEngine();
 
-// подписка на события GameEngine
-engine.ScoreChanged  += (_, e) =>
+engine.ScoreChanged += (_, e) =>
 {
     Console.ForegroundColor = ConsoleColor.Yellow;
-    Console.WriteLine($"  ? Счёт: {e.NewScore} (+{e.Delta})");
+    Console.WriteLine($"  в… РЎС‡С‘С‚: {e.NewScore} (+{e.Delta})");
     Console.ResetColor();
 };
-engine.LivesChanged  += (_, e) =>
+engine.LivesChanged += (_, e) =>
 {
-    string hearts = e.InfinityLives ? "¦ ?" : string.Concat(Enumerable.Repeat("¦", e.Lives));
-    Console.WriteLine($"  Жизни: {hearts}");
+    string hearts = e.InfinityLives ? "в™Ґ в€ћ" : string.Concat(Enumerable.Repeat("в™Ґ ", e.Lives));
+    Console.WriteLine($"  Р–РёР·РЅРё: {hearts}");
 };
-engine.GameOver      += (_, e) =>
+engine.GameOver += (_, e) =>
 {
     Console.ForegroundColor = ConsoleColor.Red;
-    Console.WriteLine($"\n  ? Игра окончена! Итоговый счёт: {e.FinalScore}");
+    Console.WriteLine($"\n  вњ– РРіСЂР° РѕРєРѕРЅС‡РµРЅР°! РС‚РѕРіРѕРІС‹Р№ СЃС‡С‘С‚: {e.FinalScore}");
     Console.ResetColor();
 };
 engine.AnswerChecked += (_, e) =>
@@ -90,12 +78,12 @@ engine.AnswerChecked += (_, e) =>
     if (e.IsCorrect)
     {
         Console.ForegroundColor = ConsoleColor.Green;
-        Console.WriteLine("  ? Верно!");
+        Console.WriteLine("  вњ” Р’РµСЂРЅРѕ!");
     }
     else
     {
         Console.ForegroundColor = ConsoleColor.Red;
-        Console.WriteLine($"  ? Неверно. Правильный ответ: {e.Task.CorrectAnswer}");
+        Console.WriteLine($"  вњ– РќРµРІРµСЂРЅРѕ. РџСЂР°РІРёР»СЊРЅС‹Р№ РѕС‚РІРµС‚: {e.Task.CorrectAnswer}");
     }
     Console.ResetColor();
 };
@@ -104,7 +92,7 @@ for (int i = 1; i <= count; i++)
 {
     var task = engine.StartNewTask(measure, mode, infinityLives);
 
-    Console.WriteLine($"--- Задание {i}/{count} -----------------------");
+    Console.WriteLine($"--- Р—Р°РґР°РЅРёРµ {i}/{count} -----------------------");
     Console.WriteLine($"  {task.QuestionText}");
 
     if (measure == MeasureMode.BySides)
@@ -116,9 +104,8 @@ for (int i = 1; i <= count; i++)
         for (int r = 0; r < h; r++)
             Console.WriteLine("  |" + new string(' ', w * 2 - 1) + "|");
         Console.WriteLine("  " + new string('-', w * 2 + 1));
-        Console.WriteLine($"  (ширина={w}, высота={h})");
-        Console.WriteLine();
-        Console.Write("  Ваш ответ: ");
+        Console.WriteLine($"  (С€РёСЂРёРЅР°={w}, РІС‹СЃРѕС‚Р°={h})\n");
+        Console.Write("  Р’Р°С€ РѕС‚РІРµС‚: ");
 
         if (int.TryParse(Console.ReadLine(), out int userAnswer))
         {
@@ -127,19 +114,19 @@ for (int i = 1; i <= count; i++)
         else
         {
             Console.ForegroundColor = ConsoleColor.Yellow;
-            Console.WriteLine("  Некорректный ввод, пропускаем.");
+            Console.WriteLine("  РќРµРєРѕСЂСЂРµРєС‚РЅС‹Р№ РІРІРѕРґ, РїСЂРѕРїСѓСЃРєР°РµРј.");
             Console.ResetColor();
         }
     }
     else
     {
         Console.ForegroundColor = ConsoleColor.Cyan;
-        Console.WriteLine($"  Подсказка: {task.HintText}");
+        Console.WriteLine($"  РџРѕРґСЃРєР°Р·РєР°: {task.HintText}");
         Console.ResetColor();
         Console.WriteLine();
-        Console.Write("  Введите ширину построенного прямоугольника: ");
+        Console.Write("  Р’РІРµРґРёС‚Рµ С€РёСЂРёРЅСѓ РїСЂСЏРјРѕСѓРіРѕР»СЊРЅРёРєР°: ");
         int.TryParse(Console.ReadLine(), out int uw);
-        Console.Write("  Введите высоту построенного прямоугольника:  ");
+        Console.Write("  Р’РІРµРґРёС‚Рµ РІС‹СЃРѕС‚Сѓ РїСЂСЏРјРѕСѓРіРѕР»СЊРЅРёРєР°: ");
         int.TryParse(Console.ReadLine(), out int uh);
         engine.SubmitDrawing(uw, uh);
     }
@@ -147,7 +134,7 @@ for (int i = 1; i <= count; i++)
     if (mode == GameMode.Learning)
     {
         Console.ForegroundColor = ConsoleColor.Cyan;
-        Console.WriteLine($"  Формула: {task.HintText}");
+        Console.WriteLine($"  Р¤РѕСЂРјСѓР»Р°: {task.HintText}");
         Console.ResetColor();
     }
 
@@ -155,5 +142,5 @@ for (int i = 1; i <= count; i++)
 }
 
 Console.WriteLine("======================================");
-Console.WriteLine($"  Итог: {engine.Session.Score} очков из {count * 10} возможных");
+Console.WriteLine($"  РС‚РѕРі: {engine.Session.Score} РѕС‡РєРѕРІ РёР· {count * 10} РІРѕР·РјРѕР¶РЅС‹С…");
 Console.WriteLine("======================================");
